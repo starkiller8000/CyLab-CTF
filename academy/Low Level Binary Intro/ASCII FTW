@@ -33,4 +33,5 @@ This program has constructed the flag using hex ascii values. Identify the flag 
    0x00000000000011fc <+147>:   movb   $0x7d,-0x12(%rbp)
 
 Probably the best known solution for this problem is setting a breakpoint after all the byte loads to memory, and then running this command in GDB (gdb) x/s $rbp-0x30 after pausing at the breakpoint.
+Another solution would be to grab the disassembly text and delete everything besides the hex numbers and then put those numbers in CyberChef.
 => academy{ASCII_IS_EASY_8BAC8D64}
