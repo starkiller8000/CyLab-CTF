@@ -29,6 +29,8 @@ This program has constructed the flag using hex ascii values. Identify the flag 
    0x00000000000011ec <+131>:   movb   $0x38,-0x16(%rbp)
    0x00000000000011f0 <+135>:   movb   $0x44,-0x15(%rbp)
    0x00000000000011f4 <+139>:   movb   $0x36,-0x14(%rbp)
+
+Probably the best known solution for this problem is setting a breakpoint after all the byte loads to memory, and then running this command in GDB (gdb) x/s $rbp-0x30 after pausing at the breakpoint.
    0x00000000000011f8 <+143>:   movb   $0x34,-0x13(%rbp)
    0x00000000000011fc <+147>:   movb   $0x7d,-0x12(%rbp)
 
