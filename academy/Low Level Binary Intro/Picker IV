@@ -1,0 +1,10 @@
+On modern operating systems, processes don't use raw physical RAM addresses directly—they use virtual addresses mapped by the OS and MMU. Because each process has its own virtual address space, 0x401000 in one program doesn't collide with 0x401000 in another or across different machines.
+... Dump of assembler code for function win:
+   0x00000000004012a1 <+0>:     endbr64
+...
+...
+Enter the address in hex to jump to, excluding '0x': 0x00000000004012a1
+You input 0x4012a1
+You won!
+academy{n3v3r_jump_t0_u53r_5uppl13d_4ddr35535_cd521e4c}
+...
