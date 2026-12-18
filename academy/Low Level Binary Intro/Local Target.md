@@ -55,10 +55,11 @@ int main(){
 ```
 ┌──(starkiller㉿DESKTOP-16B2JLG)-[~/Desktop]
 └─$ ./local-target
-Enter a string: 12345678901234561111111A
+Enter a string: 123456789012345611111111A
 
-num is 0
-Bye!
+num is 65
+You win!
+Cannot open file.
 ```
 
 <img width="683" height="536" alt="image" src="https://github.com/user-attachments/assets/7d56172a-4bc6-4a76-94b3-aee42d5ff844" />
